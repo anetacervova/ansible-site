@@ -20,3 +20,6 @@ galaxy_token
 
 # Vault password
 .vault_pass
+
+# Locally installed Ansible collections
+collections/

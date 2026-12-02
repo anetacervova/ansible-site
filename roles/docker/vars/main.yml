@@ -1,0 +1,4 @@
+---
+docker_repository_name: docker-ce-stable
+docker_repository_baseurl: "{{ docker_repository_url }}/$releasever/$basearch/stable"
+docker_repository_gpgcheck: true

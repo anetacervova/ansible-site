@@ -1,0 +1,12 @@
+---
+docker_service_name: docker
+docker_repository_url: https://download.docker.com/linux/rocky
+docker_repository_description: Docker CE Stable
+docker_repository_gpgkey: https://download.docker.com/linux/rocky/gpg
+
+docker_packages:
+  - docker-ce
+  - docker-ce-cli
+  - containerd.io
+  - docker-buildx-plugin
+  - docker-compose-plugin

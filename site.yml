@@ -10,3 +10,5 @@
   ansible.builtin.import_playbook: playbooks/users.yml
 - name: Configure Samba on bard
   ansible.builtin.import_playbook: playbooks/samba.yml
+- name: Install Docker on bard
+  ansible.builtin.import_playbook: playbooks/docker.yml
